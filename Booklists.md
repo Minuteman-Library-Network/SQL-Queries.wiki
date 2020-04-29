@@ -101,6 +101,7 @@ Booklist queries used for [the Minuteman Library Network Website](https://www.mi
 * [Massachusetts Kids' Picks - 5-6](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/commonwealth%20kids%205-6.sql)
 * [Massachusetts Kids' Picks - 7-9](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/commonwealth%20kids%207-9.sql)
 * [Massachusetts Kids' Picks - 10 and older](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/commonwealth%20kids%2010%20and%20older.sql)
+* [Medical Biographies](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Seasonal%20booklists/medical%20biographies.sql)
 * [Melville](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/Melville.sql)
 * [Mountaineering](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/mountaineering.sql)
 * [Murder](https://github.com/jmgold/SQL-Queries/blob/master/Seasonal%20booklists/murder.sql)
