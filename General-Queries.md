@@ -103,6 +103,8 @@ This is my attempt to organize my various queries, updated as time allows.
 * [Loan Rule Snapshot with blocked patron stats](https://github.com/jmgold/SQL-Queries/blob/master/loan%20rule%20snapshot%20stats.sql)
 * [Loan Rule Snapshot by Checkout](https://github.com/jmgold/SQL-Queries/blob/master/loan%20rule%20snapshot%20by%20checkout.sql)
 * [Loan Rule Snapshot by Fine](https://github.com/jmgold/SQL-Queries/blob/master/loan%20rule%20snapshot%20by%20fine.sql)
+* [Locally fulfillable holds paging](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/locally%20fulfillable%20holds%20paging.sql)
+* [Locally fulfillable holds paging - all locations](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/local%20holds%20paging%20all%20locations.sql)
 * [Mass Market Paperbacks](https://github.com/jmgold/SQL-Queries/blob/master/paperbacks.sql)
 * [Patron Activity by Age](https://github.com/jmgold/SQL-Queries/blob/master/patron%20activity%20by%20age.sql)
 * [Patron Count At a Location](https://github.com/jmgold/SQL-Queries/blob/master/patron%20counts%20at%20a%20location.sql)
