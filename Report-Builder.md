@@ -86,6 +86,34 @@ Identifies item level holds for review. Some holds should be transferred to bib 
 Provides information for outstanding holds, including details of items in transit and on the holdshelf
 # Collections
 # Create Lists
+### [Compare Review Files](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/compare%20review%20files.sql)
+Find either unique or duplicate records across two existing review files
+### [Import Builder](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/create%20list%20import%20builder.sql)
+Convert ISBN's, UPC's or Barcodes into a form that can be easily imported into Create Lists
+### [Review File to Booklist](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/review%20file%20to%20booklist.sql)
+Exports the title, author, URL for Encore and URL for Syndetics covers for the contents of a selected review file
 # Maintenance
 # Raw Data
+### [Bib Data](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/bib%20data.sql)
+Pulls together raw contents of the bib record, bib record property and record metadata tables, along with associated labels for various system codes
+### [Holding/Checkin Data](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/holding_checkin%20data.sql)
+Pulls together raw contents of the holding record, holding record location and record metadata tables, along with associated labels for various system code
+### [Item Data](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/item%20data.sql)
+Pulls together raw contents of the item record, item record property and record metadata tables, along with associated labels for various system codes
+### [Order Data](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/order%20data.sql)
+Pulls together raw contents of the order record, order record cmf and record metadata tables, along with associated labels for various system codes
+### [Record Link Data](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/record%20link%20data.sql)
+Extracts contents of the link table for bibs/items, bibs/orders or bibs/holdings(checkins)
+### [Subject Data](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/Subject%20(phrase_entry)%20data.sql)
+Pulls together raw contents of the subject index portion of the phrase_entry table along with some information from record_metadata
 # Serials
+### [Filled Cards](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/serials%20filled%20cards.sql)
+Finds nearly full checkin cards so staff may clear space for new issues
+### [Periodical Circulation By Title](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/periodical%20circulation%20by%20title.sql)
+Report provides title level circ data for issues of periodicals
+### [Periodical Holdings: Checkin Records](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/periodical%20holdings%20(checkin).sql)
+Provides list of periodical holdings based on Checkin Records
+### [Periodical Holdings: Item Records](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/periodical%20holdings%20(item).sql)
+Provides list of periodical holdings based on Item Records
+### [Last Issue Received](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/serials%20-%20last%20issue%20received.sql)
+List the most recently received issue for each checkin record at your library
