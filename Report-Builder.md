@@ -39,6 +39,51 @@ Report attempts to produce an in use scat table (icode1) by finding the most com
 ### [User Settings](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Misc%20Queries/System%20Administration/user%20settings.sql)
 Identifies which optional settings are used by each login for selected settings.
 # Circulation
+## Borrowing
+### [Checkout Location By Checkin Location](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/checkout%20location%20by%20checkin%20location%20.sql)
+Identifies the check out and in location for each item returned in the past month.
+### [Checkout Value](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/checkout%20value.sql)
+Calculates the value of all items owned by your library checked out over the past month.
+### [Checkout Location Metrics](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/checkout%20report%20by%20transaction%20location.sql)
+Provides various performance metrics for checkouts over the prior month
+### [Checkout: Unique Patron Count](https://github.com/Minuteman-Library-Network/SQL-Queries/commit/2ead92ea276708cdc51627accd71ff40f2d37ff4)
+This report allows you to approximate how many individuals checked out materials at your library over the past month
+### [Frequently Overdue Titles](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/frequently%20overdue%20titles.sql)
+Identifies the most frequently overdue titles checked out at a library
+### [On Time Checkins](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/on%20time%20checkins.sql)
+Gathers stats for on time and overdue checkins for all items returned to a specified location in the past month
+### [PType By Home Library](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/ptype%20by%20home%20library.sql)
+Crosstab report providing the current count of patrons by ptype and their chosen home library
+### [Renewals This Month](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/renewals%20this%20month.sql)
+Counts renewals each day for the past month
+## Fines
+### [Daily Fines](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/daily%20fines.sql)
+Gathers fine totals at a location for each day of the prior month
+### [Fined / Blocked Patron Overview](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/Amount%20Owed%20_%20Blocked%20Patron%20Overview.sql)
+Provides various metrics comparing blocked and non-blocked patrons at each location
+## Geography
+Produces data sets for use with building choropleth maps.  See [Patron Maps Repository](https://github.com/Minuteman-Library-Network/Patron-Maps) for further details.
+### [Patrons By Geography](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/patrons%20by%20geography.sql)
+Gathers various patron record statistics grouped on a choice of geography. Census options can be used to join results to census data.
+### [Transactions By Transaction Location](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/transactions%20by%20transaction%20location%20and%20geography.sql)
+Gathers circ transaction counts grouped on a choice of geography. Census options can be used to join results to census data
+## Holds
+### [Bib Holds Where Items Have Volumes](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/bib%20holds%20where%20items%20have%20volumes.sql)
+Identifies bib-level holds where the hold should be placed on the item level instead.
+### [Clear Holdshelf Report](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/clear%20holdshelf.sql)
+Reproduces the clear holdshelf report after the holds have already been removed
+### [False Holdshelf Status](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/false%20holdshelf%20status.sql)
+Identifies items at your library with an incorrect status of on holdshelf.
+### [Hold Age Overview](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/hold%20age%20overview.sql)
+Provides a variety of metrics for estimating the current hold wait time for segments of the collection
+### [Holds On Unavailable Titles](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/holds%20on%20unavailable%20titles.sql)
+Identify holds placed for your library on non-requestable titles
+### [Holds Soon to Expire](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/expiring%20holds.sql)
+Identifies unfilled holds that are soon to expire
+### [Item Hold Errors](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/Item%20hold%20errors.sql)
+Identifies item level holds for review. Some holds should be transferred to bib level for better patron service.
+### [Outstanding Holds](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/search%20holds.sql)
+Provides information for outstanding holds, including details of items in transit and on the holdshelf
 # Collections
 # Create Lists
 # Maintenance
