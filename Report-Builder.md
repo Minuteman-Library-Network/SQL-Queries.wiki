@@ -85,6 +85,71 @@ Identifies item level holds for review. Some holds should be transferred to bib 
 ### [Outstanding Holds](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/search%20holds.sql)
 Provides information for outstanding holds, including details of items in transit and on the holdshelf
 # Collections
+### [Shelf List](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/shelf%20list.sql)
+Produce a comprehensive shelf list of the items owned by a library. Ideal for those with collections too large to fit within a review file in Create Lists
+### [Count Holdings By Itype](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/count%20holdings%20by%20itype.sql)
+Counts either the number of items or titles in each itype within the selected category
+### [Count Holdings By Location](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/count%20holdings%20by%20location.sql)
+Counts either the number of items or titles owned by each location within the selected category
+### [Item Detail Lookup](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/item%20detail%20lookup.sql)
+Provides item details given a list of barcodes
+### [Titles In a Subject with X Copies](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/titles%20in%20a%20subject%20with%20x%20copies.sql)
+Find titles in a subject where at least x copies exist in the network.  Designed to help identify titles for non-fiction book clubs
+## Collection Development
+### [Age of Collection](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/age%20of%20collection.sql)
+This report provides an overview of how old your collection is based on publication year
+### [Collection Development Report](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/collection%20development%20report.sql)
+Provides various collection performance metrics grouped by such fields as scat code, language, and itype
+### [High Use: Not Owned](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/high%20use%20-%20not%20owed.sql)
+Identifies the titles not owned by your library that have spent the largest portion of time checked out
+### [High Use: Owned](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/high%20use%20-%20owned.sql)
+This report identifies high performing titles at a location
+### [Multiple Items](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/Multiple%20Items.sql)
+Provides item details where your library owns multiple copies of a title
+### [On Shelf Vs Checked Out](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/on%20shelf%20vs%20checked%20out.sql)
+Gathers counts of titles and items on the shelf and checked out currently by a selected grouping
+### [Purchase Alert](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/purchase%20alert.sql)
+Provides list of suggested title purchases based on the current holds to copies ratio
+### [Purchase Alert By Subject](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/purchase%20alert%20by%20subject.sql)
+Provides list of suggested title purchases in a subject, based on the current holds to copies ratio
+### [Underused items](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/underused%20items.sql)
+Identifies underperforming items at your library relative to their network wide usage
+### [Weeding: Multiple Copies](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/low%20circulation%20weeding%20-%20duplicate%20copies.sql)
+Identifies Titles at your library with multiple copies and low circulation totals
+### [Weeding: Multiple Network Copies](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/weeding%20multiple%20network%20copies.sql)
+Identifies Titles at your library with multiple copies in the network and low recent circulation
+### [Weeding: Rarely Checked Out](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/weeding%20rarely%20checked%20out.sql)
+Identifies items that have spent a low amount of time checked out since they were added to the collection
+## DEI Diversity Equity Inclusion
+### [DEI Collection Development](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/collection%20development%20by%20diversity.sql)
+Provides various collection performance metrics grouped by dei topic area
+### [DEI Popular Titles](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20dei.sql)
+Gathers the top titles in a DEI topical area, grouped by a choice of performance metric
+### [DEI Unowned Popular Titles](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20unowned%20dei.sql)
+Gathers the top titles in a DEI topical area that are not owned locally
+### [Diversity Analysis](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/diversity%20analysis.sql)
+Provides an overview of dei holdings by age group
+## Popular Titles
+### [High Wait Times](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/hold%20wait%20times.sql)
+Identifies titles with local holds and high wait times
+### [Peer Comparison](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20peer%20comparison.sql)
+This report gathers the top titles owned by a selected peer library that are not owned locally
+### [Peer Comparison By Language](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20peer%20comparison%20by%20language.sql)
+This report gathers the top titles, limited to one or more languages, that are owned by a selected peer library but are not owned locally
+### [Peer Comparison By Subject](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20peer%20comparison%20by%20subject.sql)
+This report gathers the top titles in a given subject that are owned by a selected peer library but are not owned locally
+### [Popular Titles](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles.sql)
+Gathers the top titles grouped by a choice of performance metric
+### [Popular Titles By Language](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20by%20language.sql)
+Gathers the top titles, limited by language, and grouped by a choice of performance metric
+### [Popular Titles By Subject](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20by%20subject.sql)
+Gathers the top titles in a given subject, grouped by a choice of performance metric
+### [Unowned](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20-%20unowned.sql)
+Gathers the top titles network wide that are not owned locally, grouped by a choice of performance metrics
+### [Unowned By Language](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20unowned%20by%20language.sql)
+Gathers the top titles network wide, limited by language, that are not owned locally
+### [Unowned By Subject](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/popular%20titles%20unowned%20by%20subject.sql)
+Gathers the top titles in a given subject network wide that are not owned locally
 # Create Lists
 ### [Compare Review Files](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/compare%20review%20files.sql)
 Find either unique or duplicate records across two existing review files
@@ -93,6 +158,26 @@ Convert ISBN's, UPC's or Barcodes into a form that can be easily imported into C
 ### [Review File to Booklist](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/review%20file%20to%20booklist.sql)
 Exports the title, author, URL for Encore and URL for Syndetics covers for the contents of a selected review file
 # Maintenance
+### [Course Reserves Audit](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/course%20reserves%20audit.sql)
+Gathers list of courses at a location and all bibs and items on reserve for those courses
+### [Course Reserves: Not In Use](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/course%20reserves%20-%20not%20in%20use.sql)
+Report identifies items attached to course reserve records that are not on reserve
+### [Duplicate Patron Records](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/duplicate%20patron%20records.sql)
+Identifies potential duplicate patron records
+### [Item Barcode Errors](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/item%20barcode%20errors.sql)
+Identifies item records at your library containing invalid barcodes
+### [Item Field Mismatches](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/item%20field%20mismatches.sql)
+Identifies outlying items based on a rarely used combination of 2 fixed fields to look for possible data entry errors
+### [Items Linked to Multiple Bibs](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/items%20linked%20to%20multiple%20bibs.sql)
+Identifies Item records that have been attached to multiple bib records
+### [Itype/Mattype Mismatches](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/itype%20mattype%20mismatches.sql)
+Identifies items where the itype does not match the mattype of the bib the item is attached to
+### [On the Fly Records](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/on%20the%20fly%20records.sql)
+Identifies old on the fly records that have not been corrected
+### [Potentially Missing Items](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/missing%20items.sql)
+Identifies items that may be missing
+### [Titles with Multiple Call Numbers](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/titles%20with%20multiple%20item%20call%20numbers.sql)
+Identifies Titles at a specified location where that location owns multiple copies and those copy have different call #'s
 # Raw Data
 ### [Bib Data](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/bib%20data.sql)
 Pulls together raw contents of the bib record, bib record property and record metadata tables, along with associated labels for various system codes
