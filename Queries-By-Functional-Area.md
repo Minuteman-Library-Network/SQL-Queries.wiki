@@ -1,7 +1,5 @@
 This is my attempt to organize my various queries, updated as time allows.
 
-## [Acquisitions](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Misc%20Queries/Acquisitions)
-
 ## [Annual Reports](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Misc%20Queries/Annual%20Reports)
 
 ## [Cataloging](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Misc%20Queries/Cataloging)
