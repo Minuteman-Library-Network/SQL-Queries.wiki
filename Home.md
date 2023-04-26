@@ -5,3 +5,14 @@ Collection of SQL queries developed by [the Minuteman Library Network](https://w
 See the navigation bar on the right to browse available queries.
 
 This repo is updated regularly and not all changes may be reflected within this wiki.
+
+***
+
+# Table of Contents
+
+## [Acquisitions](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Misc%20Queries/Acquisitions)
+Collection of queries designed for assisting with various acquisitions tasks such as working with funds, vendor and order records.
+## [Report Builder](https://github.com/Minuteman-Library-Network/SQL-Queries/wiki/Report-Builder)
+Queries presented here are designed for use within Minuteman's Report Builder, a canned report tool incorporated into our staff only site.
+
+
