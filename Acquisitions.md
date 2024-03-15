@@ -37,5 +37,7 @@ Used to gather the amount spent on items broken down by scat code.  Highly imper
 Gathers paid field data for open standing orders.  Sorted by record number to quickly identify titles with multiple payments
 
 # Vendors
+### [Annual Cost Increase Percentage By Vendor](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Misc%20Queries/Acquisitions/annual%20cost%20increase%20percentage%20by%20vendor.sql)
+Attempts to calculate the annual percentage increase for the costs associated with each vendor, based on invoice paid data
 ### [Edifact Usage](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Misc%20Queries/Acquisitions/edifact%20usage.sql)
 Identifies which libries/accounting units have configured a vendor for edifact ordering and lists out the relevant vendor codes for each
