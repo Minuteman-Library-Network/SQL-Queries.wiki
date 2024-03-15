@@ -1,4 +1,4 @@
-Collection of queries designed for assisting with various acquisitions tasks such as working with funds, vendor and order records.
+[Collection of queries](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Misc%20Queries/Acquisitions) designed for assisting with various acquisitions tasks such as working with funds, vendor and order records.
 
 Additional acquisitions queries, designed for use with our on demand report site, can be [found here](https://github.com/Minuteman-Library-Network/SQL-Queries/wiki/Report-Builder#acquisitions).
 
