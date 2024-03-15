@@ -4,8 +4,10 @@ Additional acquisitions queries, designed for use with our on demand report site
 
 ***
 # Funds
+### [Encumbrances_Actual By Fund](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Misc%20Queries/Acquisitions/encumbrances%20(actual)%20by%20fund.sql)
+Retrieves the total encumbrance for each fund, based solely on open order records
 ### [Manual Fund Adjustments](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Misc%20Queries/Acquisitions/manual%20fund%20adjustments.sql)
-Searches the payment history file for manual fund adjustments within an accounting unit/
+Searches the payment history file for manual fund adjustments within an accounting unit
 
 # Invoices
 ### [Invoice Line items](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Misc%20Queries/Acquisitions/invoice%20line%20items.sql)
