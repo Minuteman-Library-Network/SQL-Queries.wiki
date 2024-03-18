@@ -110,6 +110,8 @@ Provides item details where your library owns multiple copies of a title
 Gathers counts of titles and items on the shelf and checked out currently by a selected grouping
 ### [Purchase Alert](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/purchase%20alert.sql)
 Provides list of suggested title purchases based on the current holds to copies ratio
+### [Purchase Alert - NEW](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/purchase%20alert%20v2.sql)
+Updated form of purchase alert, including ISBNS, collection breakouts and a suggested purchase quantity
 ### [Purchase Alert By Subject](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/purchase%20alert%20by%20subject.sql)
 Provides list of suggested title purchases in a subject, based on the current holds to copies ratio
 ### [Underused items](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/underused%20items.sql)
@@ -157,6 +159,8 @@ Find either unique or duplicate records across two existing review files
 Convert ISBN's, UPC's or Barcodes into a form that can be easily imported into Create Lists
 ### [Review File to Booklist](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/review%20file%20to%20booklist.sql)
 Exports the title, author, URL for Encore and URL for Syndetics covers for the contents of a selected review file
+### [Review File to ISBNS/UPCS](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/review%20file%20to%20isbn_upc%20list.sql)
+Retrieves the first ISBN/UPC for all records in file as an aide for importing titles to other tools
 # Maintenance
 ### [Course Reserves Audit](https://github.com/Minuteman-Library-Network/SQL-Queries/blob/master/Custom%20reports%20site/course%20reserves%20audit.sql)
 Gathers list of courses at a location and all bibs and items on reserve for those courses
