@@ -13,3 +13,5 @@ This is my attempt to organize my various queries, updated as time allows.
 ## [Serials](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Misc%20Queries/Serials)
 
 ## [System Administration](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Misc%20Queries/System%20Administration)
+
+## [Vendors](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Misc%20Queries/Vendors)
