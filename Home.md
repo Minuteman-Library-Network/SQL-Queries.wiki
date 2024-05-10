@@ -14,7 +14,11 @@ This repo is updated regularly and not all changes may be reflected within this 
 Collection of queries designed for assisting with various acquisitions tasks such as working with funds, vendor and order records.
 ## [Annual Reports](https://github.com/Minuteman-Library-Network/SQL-Queries/wiki/Annual-Reports)
 Collection of queries used for generating annual report and compiling statistics for ARIS.
+## [Library Requests](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Library%20requests)
+Queries to fulfil specific requests from member library within Minuteman
 ## [Report Builder](https://github.com/Minuteman-Library-Network/SQL-Queries/wiki/Report-Builder)
 Queries presented here are designed for use within Minuteman's Report Builder, a canned report tool incorporated into our staff only site.
+## [Testing](https://github.com/Minuteman-Library-Network/SQL-Queries/tree/master/Testing)
+Experimental area.  Queries may be incomplete or yield unexpected results.
 
 
